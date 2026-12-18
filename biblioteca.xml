@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+  <llibres>
+    <llibre>
+      <titol>Don Quixot de la Manxa</titol>
+      <autor>Miguel de Cervantes</autor>
+      <any>1605</any>
+      <genere>Novel·la</genere>
+    </llibre>
+    <llibre>
+      <titol>Joc de trons</titol>
+      <autor>George R. R. Martin</autor>
+      <any>1996</any>
+      <genere>Fantasia</genere>
+    </llibre>
+    <llibre>
+      <titol>Dansa de dracs</titol>
+      <autor>George R. R. Martin</autor>
+      <any>2011</any>
+      <genere>Fantasia</genere>
+    </llibre>
+    <llibre>
+      <titol>El Senyor dels Anells</titol>
+      <autor>J. R. R. Tolkien</autor>
+      <any>1954</any>
+      <genere>Fantasia</genere>
+    </llibre>
+    <llibre>
+      <titol>El Petit Príncep</titol>
+      <autor>Antoine de Saint-Exupéry</autor>
+      <any>1943</any>
+      <genere>Literatura infantil</genere>
+    </llibre>
+    <llibre>
+      <titol>La veritat sobre el cas Harry Quebert</titol>
+      <autor>Joël Dicker</autor>
+      <any>2012</any>
+      <genere>Novel·la negra</genere>
+    </llibre>
+    <llibre>
+      <titol>Al Regne de la Fantasia</titol>
+      <autor>Geronimo Stilton</autor>
+      <any>2003</any>
+      <genere>Literatura infantil</genere>
+    </llibre>
+    <llibre>
+      <titol>It</titol>
+      <autor>Stephen King</autor>
+      <any>1986</any>
+      <genere>Terror</genere>
+    </llibre>
+    <llibre>
+      <titol>La resplendor</titol>
+      <autor>Stephen King</autor>
+      <any>1977</any>
+      <genere>Terror</genere>
+    </llibre>
+    <llibre>
+      <titol>Moby Dick</titol>
+      <autor>Herman Melville</autor>
+      <any>1851</any>
+      <genere>Novel·la d'aventures</genere>
+    </llibre>
+  </llibres>
+</biblioteca>
